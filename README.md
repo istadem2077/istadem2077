@@ -1,29 +1,23 @@
-# hey, i'm Ismayil Taghi-Zada 👋
+## Ismayil Taghi-Zada
 
-i'm a computer science student at **Sabancı University**.  
-into **Free-Libre Open Source Software**.  
-interested in **low-level software development** — things close to the metal.
+Computer Science student at Sabancı University. I work mostly in C++ and Python, with a focus on systems and low-level software, and I'm a long-time user of and advocate for free and open-source software.
 
-## 🛠 tech stack
-- **Languages:** C++, Python  
-- **Tools:** CLion, VS Code, GNU Coreutils, Vim, GCC(No Clang, sorry Apple :P)
-- **OS:** Fedora Linux  
-- **Other:** Git, SVN
-  
-## 📌 currently
-- building and debugging things in C++
-- using linux as my daily driver, and homelab OS
-- learning how stuff really works under the hood
+### What I'm working on
 
-## 🧠 learning goals
-- better C/C++(and development in general) practices (clean structure, separation of concerns)
-- hardware/software interfacing  
-- writing minimal but useful code
+- Writing and debugging C++ projects
+- Running Fedora Linux on my desktop and home lab
+- Learning hardware/software interfacing
 
-## 📫 contact
-- Discord: [bsdjoy]
-- Email: [iskatag2006@gmail.com]
+### Tools
 
----
+| | |
+|---|---|
+| **Languages** | C++, Python |
+| **Toolchain** | GCC, GNU Coreutils, Git, SVN |
+| **Editors** | Vim, CLion, VS Code |
+| **OS** | Fedora Linux |
 
-i mess around with code a lot. check out the repos if you're curious.
+### Contact
+
+- Email: [iskatag2006@gmail.com](mailto:iskatag2006@gmail.com)
+- Discord: `bsdjoy`
